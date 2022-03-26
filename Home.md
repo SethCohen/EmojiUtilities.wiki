@@ -8,10 +8,10 @@ Come join the [Emoji Utilities Discord](https://discord.gg/XaeERFAVfb)!
 
 ## Frequently Asked Questions
 1. ### Why are some commands greyed out?
-Some commands rely on role permissions, specifically there are three kinds of commands: Admin Commands, Manage Emojis & Stickers Commands, and regular commands. A list of what commands require what permissions, please refer to the table of contents of this wiki.
+Some commands rely on role permissions, specifically there are three kinds of commands: Admin Commands, Manage Emojis & Stickers Commands, and regular commands. Please refer to the table of contents of this wiki for what commands require what permissions.
 
 2. ### Why are some commands greyed out even if I have the proper role with the proper permissions?
 Your server may not have authed the bot to use the applications.commands scope, thus it can't access slash commands and apply permissions to roles. Please re-auth the bot with the latest bot invite and use [`/config togglecommand`](https://github.com/SethCohen/EmojiUtilities/wiki/Admin-Commands#config-togglecommand)  to fix role perms.
 
 3. ### Why does /dancify only allow ~80 characters? 
-Discord annoyingly parses emojis from a special string identifier pattern such as <a(?):[name]:[id]> into an actual emoji, e.g. :a_: for the dancing A emoji. So, parsing one character in /dancify into an emoji becomes something like 25+ characters in the final message. And a discord message limit is only 2k characters.
+Discord annoyingly parses emojis from a special string identifier pattern such as `<a(?):[name]:[id]>` into an actual emoji, e.g. :a_: for the dancing A emoji is actually a string of characters such as `<a:a_:900163710285381683>`. So, parsing one character in `/dancify` into an emoji becomes something like 25+ characters in the final message. And a discord message limit is only 2k characters.
