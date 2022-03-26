@@ -8,7 +8,7 @@ Come join the [Emoji Utilities Discord](https://discord.gg/XaeERFAVfb)!
 
 ## Frequently Asked Questions
 1. ### Why are some commands greyed out?
-Some commands rely on role permissions, specifically there are three kinds of commands: Admin Commands, Manage Emojis & Stickers Commands, and regular commands. Please refer to the table of contents of this wiki for what commands require what permissions.
+Some commands rely on role permissions, specifically there are three kinds of commands: `Admin` Commands, `Manage Emojis & Stickers` Commands, and regular commands. Please refer to the table of contents of this wiki for what commands require what permissions.
 
 2. ### Why are some commands greyed out even if I have the proper role with the proper permissions?
 Your server may not have authed the bot to use the applications.commands scope, thus it can't access slash commands and apply permissions to roles. Please re-auth the bot with the latest bot invite and use [`/config togglecommand`](https://github.com/SethCohen/EmojiUtilities/wiki/Admin-Commands#config-togglecommand)  to fix role perms.
