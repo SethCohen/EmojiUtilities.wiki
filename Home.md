@@ -4,7 +4,7 @@ This documentation is the main source of documentation for bot command usage.
 
 
 ## Questions Or Need Help?
-Come join the [Emoji Utilities Discord](https://discord.gg/XaeERFAVfb)!
+Come join the [Emoji Utilities Support Discord](https://discord.gg/XaeERFAVfb)!
 
 ## Frequently Asked Questions
 1. ### Why are some commands greyed out?
