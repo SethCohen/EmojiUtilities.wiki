@@ -3,11 +3,11 @@ Welcome to the EmojiUtilities - A discord emoji utilities bot.
 This documentation is the main source of documentation for bot command usage.
 
 ## Frequently Asked Questions
-### 1. Why are some commands greyed out?
+1. ### Why are some commands greyed out?
 Some commands rely on role permissions, specifically there are three kinds of commands: Admin Commands, Manage Emojis & Stickers Commands, and regular commands. For a list of what commands require what perms, please reference the github repo.
-### 2. Why are some commands greyed out even if I have the proper role with the proper permissions?
+2. ### Why are some commands greyed out even if I have the proper role with the proper permissions?
 Your server may not have authed the bot to use the applications.commands scope, thus it can't access slash commands and apply permissions to roles. Please re-auth the bot with the latest bot invite and use /config togglecommand to fix role perms.
-### 3. Why does /dancify only allow ~80 characters? 
+3. ### Why does /dancify only allow ~80 characters? 
 Discord annoyingly parses emojis from a special string identifier pattern such as <a(?):[name]:[id]> into an actual emoji, e.g. :a_: for the dancing A emoji. So, parsing one character in /dancify into an emoji becomes something like 25+ characters in the final message. And a discord message limit is only 2k characters.
 
 ## Questions Or Need Help?
