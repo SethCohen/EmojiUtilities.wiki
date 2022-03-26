@@ -3,7 +3,7 @@ Requires a role with `Administator` permissions.
 - ### config countmessages
     - `/config countmessages flag: True|False`
     - Allows bot to count messages into server's db.
-- ### /config countreacts
+- ### config countreacts
     - `/config countreacts flag: True|False`
     - Allows bot to count reacts into server's db.
 - ### config countselfreacts
