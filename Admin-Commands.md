@@ -18,3 +18,9 @@ Requires a role with `Administator` permissions.
 - ### resetdb
     - `/resetdb`
     - Resets all emoji records from a server's db. Doesn't reset a server's config settings though.
+- ### lockemoji
+    - `/lockemoji emoji: <emoji> role: <role>`
+    - Restricts a specified emoji to a specified role so only that role has access to that emoji.
+- ### unlockemoji
+    - `/unlockemoji emoji: <emoji>`
+    - Removes an emoji's role restrictions - or more specifically, just "restricts" an emoji to the `@everyone` role. It's essentially the same as calling `/lockemoji emoji: <emoji> role: @everyone`
