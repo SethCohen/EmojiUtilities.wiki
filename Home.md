@@ -9,6 +9,7 @@ Come join the [Emoji Utilities Support Discord](https://discord.gg/XaeERFAVfb)!
 ## Frequently Asked Questions
 1. ### Why are some commands greyed out?
 Try either re-authing the bot, using `/config togglecommand` such as the example image below, or try kicking the bot and re-inviting.
+
 ![example](https://i.imgur.com/VBE4vJS.png)
 
 2. ### Why does /dancify only allow ~80 characters? 
