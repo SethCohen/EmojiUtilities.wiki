@@ -8,9 +8,7 @@ Come join the [Emoji Utilities Support Discord](https://discord.gg/XaeERFAVfb)!
 
 ## Frequently Asked Questions
 1. ### Why are some commands greyed out?
-Try either re-authing the bot, using `/config togglecommand` such as the example image below, or try kicking the bot and re-inviting.
-
-![example](https://i.imgur.com/VBE4vJS.png)
+You are missing permissions. I would recommend asking the Server Owner or an Administrator of your server to check bot slash command permission settings via **Server Settings > Integrations > Emoji Utilities**.
 
 2. ### Why does /dancify only allow ~80 characters? 
 Discord annoyingly parses emojis from a special string identifier pattern such as `<a(?):[name]:[id]>` into an actual emoji, e.g. `:a_:` for the dancing A emoji is actually a string of characters such as `<a:a_:900163710285381683>`. So, parsing one character in `/dancify` into an emoji becomes something like 25+ characters in the final message. And a discord message limit is only 2k characters.
