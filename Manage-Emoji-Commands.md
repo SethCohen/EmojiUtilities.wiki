@@ -1,9 +1,10 @@
 Requires a role with `Manage Emojis And Stickers` permissions.
 
-- ### copysteal 
-    - `/copysteal emoji: <emoji> optional:name: <name>`
+- ### emojisteal
+    - `/emojisteal emoji: <emoji> optional:name: <name>`
     - Takes in a discord emoji from another server and uploads it to your server. Randomly generates a name if one is
       not given. If user does not have Nitro, `/uploademoji` may be the better command instead.
+    - Note: `/copysteal` has been renamed to `/emojisteal` 
   <details>
     <summary>Example</summary>
 
