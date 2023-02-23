@@ -56,3 +56,21 @@
 
   ![](https://i.imgur.com/4RDxIHt.gif)
   </details>
+
+- ### help
+    - `/help`
+    - Prints a list of useful bot-related resources to chat.
+  <details>
+    <summary>Example</summary>
+
+  ![](https://i.imgur.com/6hbiXpT.png)
+  </details>
+
+- ### optself
+    - `/optself`
+    - Opts a user out of bot emoji usage tracking.
+  <details>
+    <summary>Example</summary>
+
+  ![](https://i.imgur.com/s5KbI8f.png)
+  </details>
