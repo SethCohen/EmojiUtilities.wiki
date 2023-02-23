@@ -44,3 +44,11 @@ Requires a role with `Manage Emojis And Stickers` permissions.
 
   ![](https://i.imgur.com/SL47Py5.gif)
   </details>
+- ### stickersteal
+    - `/stickersteal messageid: <url> tag: <unicode discord emoji> optional:name: <name>`
+    - Steals a sticker by message id and uploads it to your server.
+  <details>
+    <summary>Example</summary>
+
+  ![](https://i.imgur.com/iBnHYPl.gif)
+  </details>
