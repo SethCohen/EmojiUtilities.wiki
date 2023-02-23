@@ -12,9 +12,6 @@ Requires a role with `Administator` permissions.
 - ### config allownsfw
     - `/config allownsfw flag: True|False`
     - Allows for NSFW results with `/search` and `/random`
-- ### config togglecommand
-    - `/config togglecommand command: <name> flag: True | False`
-    - Disables/Enables a specified command completely, regardless of role or user perms.
 - ### resetdb
     - `/resetdb`
     - Resets all emoji records from a server's db. Doesn't reset a server's config settings though.
